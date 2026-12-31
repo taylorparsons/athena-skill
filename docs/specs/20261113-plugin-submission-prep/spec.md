@@ -17,7 +17,8 @@ Functional requirements:
 - FR-004: SUBMISSION_NOTES.md at the repo root holds draft privacy and data-handling answers, labeled as drafts for the owner to confirm. (Sources: CR-20261113-1034)
 - FR-005: `claude plugin validate` passes with no warnings for the plugin, including the --profile directory check. (Sources: CR-20261113-1034; D-20261113-1040)
 - FR-006: No push, merge, visibility change, or directory submission. (Sources: CR-20261113-1034; D-20261113-1042)
-- FR-007: The submitted folder plugins/athena-loop contains no install steps, shell commands, hook or agent file names, or settings file names that the directory policy check flags. ./scripts/owl references stay. (Sources: CR-20261230-1608)
+- FR-007: The submitted folder plugins/athena-loop contains no install steps, shell commands, hook or agent file names, or settings file names that the directory policy check flags. (Sources: CR-20261230-1608)
+- FR-008: The submitted folder contains no script commands and no web addresses in Markdown; the skill and Owl helper read and edit docs/ directly. Link fields in plugin.json stay. (Sources: CR-20261230-1614; D-20261230-1614)
 
 ## Edge cases
 - agents/OWL-IMPLEMENTATION.md lacks frontmatter and would load as an agent (Verifies: FR-005; D-20261113-1039)

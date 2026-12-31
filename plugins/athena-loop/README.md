@@ -12,9 +12,9 @@ Developers who use Claude Code and want every change tied to a written request, 
 
 Works with Claude Code 2.1.275 or later.
 
-## What it does not include
+## What it includes
 
-This plugin ships Markdown only: the skill, its references and templates, and the Owl helper. It includes no scripts or programs. The skill uses `./scripts/owl` in your project. The [main repository](https://github.com/taylorparsons/athena-skill) explains how to add it.
+Markdown only: the skill, its references and templates, and the Owl helper. It includes no scripts or programs. Claude reads and edits the files in your project's `docs/` folder directly, searching by ID so that it reads only the entries it needs.
 
 ## Usage
 
@@ -22,10 +22,8 @@ Ask Claude to start work on a feature in a project that uses ATHENA docs, for ex
 
 ## Privacy
 
-Athena Loop collects and transmits nothing. It has no network calls, no telemetry, and no connectors. Anything it writes goes to your own project's `docs/` folder. See the [Privacy section](https://github.com/taylorparsons/athena-skill#privacy) of the main README.
+Athena Loop collects and transmits nothing. It has no network calls, no telemetry, and no connectors. Anything it writes goes to your own project's `docs/` folder.
 
 ## License
 
 MIT. See LICENSE. Contact: taylor.parsons@gmail.com
-
-Source of truth: the [main repository](https://github.com/taylorparsons/athena-skill).

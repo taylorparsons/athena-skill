@@ -1143,3 +1143,12 @@ PRD: Plugin directory submission
 Decision: Fix the findings in plugins/athena-loop only (no appeal). Delete the duplicate agent file under skills/athena/agents, remove install and command text, keep ./scripts/owl references and the Owl agent, bump to 2.3.1. Root skills/athena is unchanged.
 Rationale: The directory reads the submitted folder; the skill depends on ./scripts/owl.
 Alternatives considered: appeal (slower, outcome unknown); remove the Owl agent (loses a feature); edit the root skill (not submitted).
+
+## D-20261230-1614
+Date: 2026-12-30 16:14
+Inputs: CR-20261230-1614
+PRD: Plugin directory submission
+
+Decision: "make the changes" means rewrite plugins/athena-loop without any script commands. Claude reads and edits docs/ directly, searching by ID and reading only the matching entry. Remove web addresses from the README body; keep the link fields in plugin.json. Bump the plugin to 2.4.0. Root skills/athena is unchanged.
+Rationale: The directory refused for "files with commands or web addresses". Same file formats keep the plugin compatible with script-based projects.
+Alternatives considered: appeal (needs no file changes).

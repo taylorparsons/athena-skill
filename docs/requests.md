@@ -1001,3 +1001,12 @@ can we address this? (directory findings: "Image or font file that the plugin's 
 help me fix to I can submit
 
 [Pasted directory validator result] "Validation has warnings · Directory policy failed. Needs you: Remove install steps, download and shell commands, package manager names, variables, and names of settings or credentials files from every file, including the README and plugin.json. Files include agents/owl-of-athena.md, skills/athena/agents/owl-of-athena.md, skills/athena/references/setup.md (settings, credentials, hooks, or agents), README.md, skills/athena/references/commits.md (install). The check also flags hook names, names of agent files, Claude Code options, steps that start another AI agent, ${...} options in skill text, character codes, code that looks like an address, and links that aren't plain [text](target)."
+
+## CR-20261230-1614
+
+### Metadata
+- **Date:** 2026-12-30 16:14
+- **Source:** chat
+
+### Request (verbatim):
+make the changes
