@@ -9,8 +9,4 @@ Paste the output into the new session together with one line: "Use the athena sk
 For a deeper reconstruction:
 - `./scripts/owl show <CR-...|D-...>` — full text of specific entries
 - `./scripts/owl why <FR-...>` — requirement → sources → tasks → commits
-- `git log --oneline -10` — recent traceable commits
-
-Legacy repos (still on `progress.txt`) can also use:
-- `python3 scripts/validate_progress_log.py --repo .`
-- `python3 scripts/print_resume_prompt.py --repo .`
+- the recent Git history — traceable commits

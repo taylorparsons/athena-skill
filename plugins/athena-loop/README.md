@@ -2,23 +2,19 @@
 
 A Claude Code plugin for ATHENA, a PRD-driven delivery loop with a token-lean audit trail: requests, decisions, specs, tasks, and commits.
 
-It adds the `athena` skill and the Owl of Athena sub-agent. The skill walks Claude through capturing each request verbatim, recording decisions, keeping a feature spec and task list, and linking commits back to them.
+It adds the `athena` skill and the Owl of Athena archive helper. The skill walks Claude through capturing each request verbatim, recording decisions, keeping a feature spec and task list, and linking commits back to them.
 
 ## Who it is for
 
 Developers who use Claude Code and want every change tied to a written request, decision, requirement, and task.
 
-## Install
+## Compatibility
 
-```
-/plugin install athena-loop --marketplace taylorparsons/athena-skill
-```
-
-Requires Claude Code 2.1.275 or later.
+Works with Claude Code 2.1.275 or later.
 
 ## What it does not include
 
-This plugin ships Markdown only: the skill, its references and templates, and the Owl agent. It includes no scripts or programs. The skill refers to `./scripts/owl` in your project. To set that up, follow the "Bootstrap ATHENA docs" steps in the main repository README: https://github.com/taylorparsons/athena-skill
+This plugin ships Markdown only: the skill, its references and templates, and the Owl helper. It includes no scripts or programs. The skill uses `./scripts/owl` in your project. The [main repository](https://github.com/taylorparsons/athena-skill) explains how to add it.
 
 ## Usage
 
@@ -26,10 +22,10 @@ Ask Claude to start work on a feature in a project that uses ATHENA docs, for ex
 
 ## Privacy
 
-Athena Loop collects and transmits nothing. It has no network calls, no telemetry, and no connectors. Anything it writes goes to your own project's `docs/` folder. See the Privacy section of the main README: https://github.com/taylorparsons/athena-skill#privacy
+Athena Loop collects and transmits nothing. It has no network calls, no telemetry, and no connectors. Anything it writes goes to your own project's `docs/` folder. See the [Privacy section](https://github.com/taylorparsons/athena-skill#privacy) of the main README.
 
 ## License
 
 MIT. See LICENSE. Contact: taylor.parsons@gmail.com
 
-Source of truth: https://github.com/taylorparsons/athena-skill (this folder is copied from `skills/athena`; keep them in sync).
+Source of truth: the [main repository](https://github.com/taylorparsons/athena-skill).

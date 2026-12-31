@@ -1134,3 +1134,12 @@ Inputs: CR-20261116-1425
 PRD: (n/a)
 
 D: Package the plugin as a scripts-free subfolder plugins/athena-loop/ (manifest, icon, README, LICENSE, skills/athena Markdown + references + templates, owl agent Markdown). Excluded: scripts (.py/.sh/owl), the SVG asset, docs/, usecase-comparison/. Rationale: the owner's GitHub account is not a Verified organization, so the directory refuses scripts and other files outside its allowed types; the plugin never installed ./scripts/owl into projects anyway (README Option C bootstraps them from GitHub). Copies come from skills/athena; the Codex install path skills/athena is untouched.
+
+## D-20261230-1609
+Date: 2026-12-30 16:09
+Inputs: CR-20261230-1608
+PRD: Plugin directory submission
+
+Decision: Fix the findings in plugins/athena-loop only (no appeal). Delete the duplicate agent file under skills/athena/agents, remove install and command text, keep ./scripts/owl references and the Owl agent, bump to 2.3.1. Root skills/athena is unchanged.
+Rationale: The directory reads the submitted folder; the skill depends on ./scripts/owl.
+Alternatives considered: appeal (slower, outcome unknown); remove the Owl agent (loses a feature); edit the root skill (not submitted).

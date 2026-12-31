@@ -13,3 +13,4 @@ Status legend: TODO | IN PROGRESS | DONE
 - [2026-11-13] T-007: Write SUBMISSION_NOTES.md (draft answers; TODOs listed; repo grep for secrets, personal identifiers, egress). (Implements: FR-004) — DONE
 - [2026-11-13] T-008: Run claude plugin validate --strict --profile directory on ./athena-skill (passes); run validate_install_targets.py (OK), unittest (23 OK). Traceability validator flags pre-existing older specs; this feature's Spec pointer fixed. (Implements: FR-005) — DONE
 - [2026-11-13] T-009: Commit locally on submission-prep with traceability trailers. No push, no merge, no submission. (Implements: FR-006) — DONE
+- [2026-12-30] T-010: Clear directory policy findings in plugins/athena-loop; bump plugin to 2.3.1. (Implements: FR-007) (Skills: athena) — DONE

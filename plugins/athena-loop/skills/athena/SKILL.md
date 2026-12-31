@@ -12,7 +12,7 @@ The audit trail lives in `docs/` but is **script-gated**: never Read `docs/reque
 
 ## 1) Open the session
 
-- Claude Code: if the `Athena Active Context` memory is present, use it and skip the next step.
+- If an `Athena Active Context` note is already in your context, use it and skip the next step.
 - Otherwise run `./scripts/owl context` — prints active feature, goal, IN PROGRESS/NEXT, recent CR/D IDs, and the latest request.
 - Repo has no `docs/` audit files, or still has `docs/progress.txt`? See `references/setup.md`.
 - Summarize the session goal in one sentence before changing anything.
@@ -60,8 +60,8 @@ Whenever you interpret ambiguity, choose tradeoffs, or change scope:
       EOF
 
 - Reconcile before finalizing a task and after any merge: spec `Status:` matches reality; PRD backlog updated (shipped items cite their CR and one concrete evidence path); merge commit hash recorded via `add-note`, or `pending merge` if not merged yet.
-- Git repos: commit when a task reaches DONE — `python3 scripts/commit_with_traceability.py --feature <FEATURE_ID> --task <T-...> --summary "<what>" --cr <CR-...> [--decisions <D-...>]`. Staging modes and message format: `references/commits.md`. **Never push or open PRs unless the user explicitly asks.**
-- Claude Code: refresh memory with `./scripts/owl write-memory`.
+- Git repos: commit when a task reaches DONE, citing the feature, task, CR, and any decisions. Staging rules and message format: `references/commits.md`. **Never push or open PRs unless the user explicitly asks.**
+- Refresh the session note with `./scripts/owl write-memory`.
 
 ## Owl commands (the KB gateway)
 
@@ -77,13 +77,13 @@ Whenever you interpret ambiguity, choose tradeoffs, or change scope:
 | Keep requests.md / decisions.md lean | `owl archive-logs [--keep-days 30] [--keep-last 20] [--dry-run]` — old entries move to `docs/audit/<log>-YYYY-MM.md`; `owl show <ID>` still finds them |
 | Keep Done specs lean | `owl archive-specs [--dry-run]` — spec.md shrinks to title/Status/Summary/FR/AS/Sources lines, full text in `docs/audit/specs/<id>.md`; `owl restore-spec <id>` undoes it |
 | Both at once | `owl trim [--dry-run]` — run `--dry-run` first |
-| Rebuild index / refresh memory | `owl update-index`, `owl write-memory` |
+| Rebuild index / refresh session note | `owl update-index`, `owl write-memory` |
 
-A feature is **done** when `tasks.md` has nothing under NEXT or IN PROGRESS, `spec.md` says `Status: Done`, and the PRD shows it shipped — then run `owl archive <id>`. In Claude Code you may instead dispatch the Owl sub-agent (`.claude/agents/owl-of-athena.md`) when you want a narrative summary; in Codex just run the script.
+A feature is **done** when `tasks.md` has nothing under NEXT or IN PROGRESS, `spec.md` says `Status: Done`, and the PRD shows it shipped — then run `owl archive <id>`.
 
 ## References (load only when needed)
 
-- `references/setup.md` — creating `docs/` in a new or adopted repo; git-history bootstrap; migrating off `progress.txt` (`owl migrate`)
+- `references/setup.md` — creating `docs/` in a new or adopted repo; summarizing existing Git history; migrating off `progress.txt` (`owl migrate`)
 - `references/commits.md` — staging guardrails, docs-only mode, commit message format
 - `references/recovery.md` — restoring context after a reset
 

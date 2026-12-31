@@ -990,3 +990,14 @@ can we address this? (directory findings: "Image or font file that the plugin's 
 
 ### Request (verbatim):
 (pasted directory result for Athena Loop v2.3.0 commit 187dbb0: State Failed, "Refused by directory policy" - scripts, programs and files outside the allowed types are accepted only from Verified organizations; fix: put the plugin in a subfolder and submit that folder)
+
+## CR-20261230-1608
+
+### Metadata
+- **Date:** 2026-12-30 16:08
+- **Source:** chat
+
+### Request (verbatim):
+help me fix to I can submit
+
+[Pasted directory validator result] "Validation has warnings · Directory policy failed. Needs you: Remove install steps, download and shell commands, package manager names, variables, and names of settings or credentials files from every file, including the README and plugin.json. Files include agents/owl-of-athena.md, skills/athena/agents/owl-of-athena.md, skills/athena/references/setup.md (settings, credentials, hooks, or agents), README.md, skills/athena/references/commits.md (install). The check also flags hook names, names of agent files, Claude Code options, steps that start another AI agent, ${...} options in skill text, character codes, code that looks like an address, and links that aren't plain [text](target)."
