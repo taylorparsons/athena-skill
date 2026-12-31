@@ -1,12 +1,9 @@
 # Context Recovery (after a reset)
 
-When conversation context is lost, regenerate a resume prompt from repo state:
+When conversation context is lost, rebuild it from the repo:
 
-    ./scripts/owl context
+1. Read `docs/athena-index.md` and find the Active feature.
+2. Read that feature's `tasks.md` and the latest entry in its `notes.md`.
+3. Find the latest entry in `docs/requests.md` and read only that entry.
 
-Paste the output into the new session together with one line: "Use the athena skill and continue the active feature." That is sufficient — the block contains the active feature, goal, task state, and recent CR/D IDs.
-
-For a deeper reconstruction:
-- `./scripts/owl show <CR-...|D-...>` — full text of specific entries
-- `./scripts/owl why <FR-...>` — requirement → sources → tasks → commits
-- the recent Git history — traceable commits
+For more depth, search for a CR, D, or FR ID to follow a requirement from request to task, and check the recent Git history for traceable commits.
